@@ -16,7 +16,7 @@ services:
   jme-crypto-schema-registry:
     ports: !reset [ ]
 
-  minio:
+  rustfs:
     ports: !reset [ ]
 
   vault:

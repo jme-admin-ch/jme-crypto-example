@@ -15,9 +15,9 @@ jme:
   crypto:
     objectstorage:
       connection:
-        access-url: http://minio:9000
-        access-key: local
-        secret-key: localsecret
+        access-url: http://rustfs:9000
+        access-key: rustfsadmin
+        secret-key: rustfsadmin
 jeap:
   messaging:
     kafka:

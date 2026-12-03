@@ -50,8 +50,8 @@ jme:
   crypto:
     objectstorage:
       connection:
-        access-key: local
-        secret-key: localsecret
+        access-key: rustfsadmin
+        secret-key: rustfsadmin
 jeap:
   web:
     tls:

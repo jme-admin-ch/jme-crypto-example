@@ -16,7 +16,7 @@ The application simulates a small "video game store" and uses encryption in thre
   (`GameService`/`GameRepository`).
 - **Encrypted content persisted to S3** (`GameReviewsRestController`, `/api/gamereviews`) — creates a `GameReview`
   whose `reviewText` is encrypted and stored in an S3-compatible object store (`S3ObjectStoreRepository`, backed
-  by MinIO locally), and publishes a Kafka event (`GameReviewPublisher`/`KafkaGameReviewPublisher`) when a review
+  by RustFS locally), and publishes a Kafka event (`GameReviewPublisher`/`KafkaGameReviewPublisher`) when a review
   is created.
 - **Escrow decryption** (`EscrowRestController`, `/api/escrow`) — decrypts a jEAP crypto data container using an
   escrow private key directly (no Vault involved), demonstrating the "break glass" recovery path. See the endpoint's
@@ -43,7 +43,7 @@ To use this project, ensure you have the following installed:
 ### Infrastructure
 
 Before the examples can be started the infrastructure has to be started using docker. This starts a PostgreSQL
-database, a Kafka broker with schema registry, a MinIO S3-compatible object store, and a HashiCorp Vault instance
+database, a Kafka broker with schema registry, a RustFS S3-compatible object store, and a HashiCorp Vault instance
 (used for key management):
 
 ```shell

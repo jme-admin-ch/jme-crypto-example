@@ -16,8 +16,8 @@ jme:
     objectstorage:
       connection:
         access-url: http://localhost:9000
-        access-key: local
-        secret-key: localsecret
+        access-key: rustfsadmin
+        secret-key: rustfsadmin
 jeap:
   messaging:
     kafka:
