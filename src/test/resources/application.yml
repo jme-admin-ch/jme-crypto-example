@@ -52,6 +52,7 @@ jme:
       connection:
         access-key: rustfsadmin
         secret-key: rustfsadmin
+        region: us-east-1
 jeap:
   web:
     tls:
